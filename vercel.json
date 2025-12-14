@@ -1,0 +1,8 @@
+{
+  "buildCommand": "pip install -r requirements.txt",
+  "outputDirectory": ".",
+  "env": {
+    "OPENAI_API_KEY": "@openai-api-key"
+  },
+  "analytics": true
+}
